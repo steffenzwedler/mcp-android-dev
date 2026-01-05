@@ -1,0 +1,29 @@
+{
+  "name": "mcp-android-dev",
+  "version": "1.0.0",
+  "description": "MCP server for closed-loop Android development with build, test, deploy, and UI verification capabilities",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "mcp-android-dev": "./index.js"
+  },
+  "keywords": [
+    "mcp",
+    "android",
+    "development",
+    "automation",
+    "ui-testing",
+    "claude"
+  ],
+  "author": "Steffen Zwedler",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@anthropic-ai/sdk": "^0.32.0",
+    "sharp": "^0.33.0",
+    "xml2js": "^0.6.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

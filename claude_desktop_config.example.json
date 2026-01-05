@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "android-dev": {
+      "command": "node",
+      "args": [
+        "/absolute/path/to/mcp-android-dev/index.js"
+      ],
+      "env": {
+        "ANDROID_HOME": "/path/to/Android/Sdk",
+        "ANTHROPIC_API_KEY": "your-anthropic-api-key-here"
+      }
+    }
+  }
+}
